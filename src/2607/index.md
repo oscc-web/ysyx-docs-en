@@ -410,15 +410,15 @@ pageClass: "ysyx-index"
 		</tr>
 		<tr class="Stage-A">
 			<td></td> <td task>Privilege level and xv6</td> <td>0</td>
-            <td _>
-			 <!-- </td> <td _> </td> <td _> </td> -->
+            <td _></td> 
+			<!-- <td _> </td> <td _> </td> -->
             <!-- 环境       工具       数电        微结构       软件 -->
 			<td _></td> <td _></td> <td _></td> <td _></td>
 		</tr>
 		<tr class="Stage-A">
 			<td></td> <td task>Boot Linux and Debian</td> <td>0</td>
-            <td _> 
-			<!-- </td> <td _> </td> <td _> </td> -->
+            <td _> </td>
+			<!--  <td _> </td> <td _> </td> -->
             <!-- 环境       工具       数电        微结构       软件 -->
 			<td _></td> <td _></td> <td _></td> <td _></td>
 		</tr>
