@@ -218,7 +218,7 @@ pageClass: "ysyx-index"
 			<td _></td> <td _></td> <td x></td> <td _></td>
 		</tr>
 		<tr class="Achievement">
-			<td colspan="11"><a href="2607/e/9.html" target="_blank"><i class="fa fa-flag"></i> Submission of pre-study defense application</a></td>
+			<td colspan="11"><a href="2607/e/9.html" target="_blank"><i class="fa fa-flag"></i> Submission of pre-study assessment application</a></td>
 		</tr>
 		<tr class="Stage-D">
 			<td stage-title rowspan="13">D Stage</td>
